@@ -683,6 +683,21 @@
 | 2026-11-20 | researcher | IDEA-685: Headless SSH / Container Login Detection & `--no-browser` Port-Forwarding Guide | PENDING |
 | 2026-11-20 | researcher | IDEA-686: MCP Progress Notification Heartbeats (`notifications/progress`) During Long Human Waits | PENDING |
 | 2026-11-20 | researcher | IDEA-687: Claude Code `Notification` & `PermissionRequest` Real-Time Hook Adapters | PENDING |
+| 2026-12-04 | researcher | IDEA-703: Mask OAuth Secrets, Authorization Codes, and Protocol Dumps in `OAuthDynamicClient` Output | PENDING |
+| 2026-12-04 | researcher | IDEA-704: Clock-Skew Leeway, Timeout Hardening, and Re-Login Recovery in OAuth Token Lifecycle | PENDING |
+| 2026-12-04 | researcher | IDEA-705: Verified Key Registration & Re-Sync on Login in `crypto.ensure_agent_keypair()` | PENDING |
+| 2026-12-04 | researcher | IDEA-706: Interactive Quick-Action `--choice` Support in `notify-completion` & Stop Hook | PENDING |
+| 2026-12-04 | researcher | IDEA-707: Empty-Response, Missing-Transcript & Stop-Phrase Normalization Guard in `review_and_continue` Hook | PENDING |
+| 2026-12-04 | researcher | IDEA-708: Bounded Timeout, `turn-id` Metadata, and Payload Truncation in `hitl-codex-notify` | PENDING |
+| 2026-12-04 | researcher | IDEA-709: Real Response Propagation in `notify_human()` & Typed `inspect.Signature` Synthesis in `proxy_handler_v2.py` | PENDING |
+| 2026-12-04 | researcher | IDEA-710: Per-Session `--agent-name` / `--agent-id` Binding in `hitl-cli proxy` | PENDING |
+| 2026-12-04 | researcher | IDEA-711: OAuth Dynamic Client Reuse (`--re-register`) & Automatic `invalid_client` Recovery | PENDING |
+| 2026-12-04 | researcher | IDEA-712: Strict `Content-Type` & Non-JSON Response Guard in `ApiClient._handle_response()` | PENDING |
+| 2026-12-04 | researcher | IDEA-713: `MCPClient.validate_agent_exists()` TTL Cache & Error-Distinguishing Lookup | PENDING |
+| 2026-12-04 | researcher | IDEA-714: Date-Boundary & Pagination Fix plus Subprocess Timeouts in `hitl-daily-report` | PENDING |
+| 2026-12-04 | researcher | IDEA-715: PEP 561 `py.typed` Marker & Clean Public SDK Exports (`hitl_cli.__init__`) | PENDING |
+| 2026-12-04 | researcher | IDEA-716: Expanded `ruff` Lint Rules (`B`, `UP`, `ASYNC`, `S`) & CI Formatting Gate | PENDING |
+| 2026-12-04 | researcher | IDEA-717: RFC 8252 IPv4/IPv6 Dual-Stack Loopback Binding (`127.0.0.1` / `::1`) in `OAuthDynamicClient` | PENDING |
 
 ---
 
