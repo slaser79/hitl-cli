@@ -683,6 +683,21 @@
 | 2026-11-20 | researcher | IDEA-685: Headless SSH / Container Login Detection & `--no-browser` Port-Forwarding Guide | PENDING |
 | 2026-11-20 | researcher | IDEA-686: MCP Progress Notification Heartbeats (`notifications/progress`) During Long Human Waits | PENDING |
 | 2026-11-20 | researcher | IDEA-687: Claude Code `Notification` & `PermissionRequest` Real-Time Hook Adapters | PENDING |
+| 2026-12-11 | researcher | IDEA-718: Propagate `typer.Exit` Before `except Exception` Across CLI Commands in `hitl_cli/main.py` | PENDING |
+| 2026-12-11 | researcher | IDEA-719: `HITL_SERVER_URL` Normalization & Non-Loopback HTTPS Enforcement | PENDING |
+| 2026-12-11 | researcher | IDEA-720: Prefix-Collision-Safe Response Extraction (`--raw` / `rsplit`) in `review_and_continue` Hook | PENDING |
+| 2026-12-11 | researcher | IDEA-721: Unify Divergent E2EE Device-Key Endpoints & Consolidate `ApiClient`/`Proxy` Crypto Flows | PENDING |
+| 2026-12-11 | researcher | IDEA-722: Dynamic `HITL_LOG_LEVEL` & `--debug` Root Flag Support with Stdio-Safe `stderr` Logging | PENDING |
+| 2026-12-11 | researcher | IDEA-723: Explicit UTF-8 Transcript Decoding & Subprocess `stderr`/`stdout` Diagnostics in Hooks (Issue #70) | PENDING |
+| 2026-12-11 | researcher | IDEA-724: `hitl-cli agents show / rename` Subcommands & SDK `rename_agent()` Parity | PENDING |
+| 2026-12-11 | researcher | IDEA-725: Multi-Block Text Separator & Tool-Only Turn Guard in `review_and_continue` Transcript Extraction | PENDING |
+| 2026-12-11 | researcher | IDEA-726: Network Transport & Non-JSON Error Resilience in `OAuthDynamicClient` and `refresh_oauth_token()` | PENDING |
+| 2026-12-11 | researcher | IDEA-727: Orphaned `oauth_client.json` Rollback & Clean Thread Shutdown on `Ctrl+C` During `hitl-cli login` | PENDING |
+| 2026-12-11 | researcher | IDEA-728: Actionable `CryptoError` & Corrupt-Key Diagnostics in `hitl_cli/crypto.py` | PENDING |
+| 2026-12-11 | researcher | IDEA-729: Proxy Startup Pre-Flight Device-Key Check & Exact Custom MCP Path Preservation | PENDING |
+| 2026-12-11 | researcher | IDEA-730: Hardened PyPI Release Gate, OIDC-Only Publishing, and Python 3.13 / Wheel Smoke Checks in CI | PENDING |
+| 2026-12-11 | researcher | IDEA-731: `hitl-daily-report` Program-Name Fix, Configurable Blocker Labels, and `--strict` Exit Code | PENDING |
+| 2026-12-11 | researcher | IDEA-732: Custom Corporate CA Bundle Support (`HITL_CA_BUNDLE` / `SSL_CERT_FILE`) Across HTTP & MCP Transports | PENDING |
 
 ---
 
