@@ -683,6 +683,21 @@
 | 2026-11-20 | researcher | IDEA-685: Headless SSH / Container Login Detection & `--no-browser` Port-Forwarding Guide | PENDING |
 | 2026-11-20 | researcher | IDEA-686: MCP Progress Notification Heartbeats (`notifications/progress`) During Long Human Waits | PENDING |
 | 2026-11-20 | researcher | IDEA-687: Claude Code `Notification` & `PermissionRequest` Real-Time Hook Adapters | PENDING |
+| 2026-12-18 | researcher | IDEA-733: Derive Device-Key API Origin from `backend_url` in `hitl-cli proxy` | PENDING |
+| 2026-12-18 | researcher | IDEA-734: Fail-Fast Removal of Broken `get_mcp_token()` Path Preventing Orphaned Agent Creation | PENDING |
+| 2026-12-18 | researcher | IDEA-735: Remove Unused Legacy Dependencies (`google-auth`, `google-auth-oauthlib`, `authlib`) from Package & Nix Closure | PENDING |
+| 2026-12-18 | researcher | IDEA-736: `hitl-cli login --force` Stale-Token Bypass & `logout` Active `HITL_API_KEY` Override Warning | PENDING |
+| 2026-12-18 | researcher | IDEA-737: Missing `expires_in` & JWT `exp`-Claim Fallback in OAuth Token Lifecycle | PENDING |
+| 2026-12-18 | researcher | IDEA-738: Multi-Block `TextContent` Aggregation & Duplicated Result-Parser Removal in `MCPClient.call_tool()` | PENDING |
+| 2026-12-18 | researcher | IDEA-739: Forward `agent_name` Attribution in REST & E2EE Payloads (`ApiClient`, `main.py`, `sdk.py`) | PENDING |
+| 2026-12-18 | researcher | IDEA-740: Unify `crypto.py` Key Path with `config.CONFIG_DIR` & Enforce `0o700` Directory Permissions | PENDING |
+| 2026-12-18 | researcher | IDEA-741: Validate `code` Presence & CSRF `state` Inside `OAuthCallbackHandler.do_GET()` Before Rendering Success HTML | PENDING |
+| 2026-12-18 | researcher | IDEA-742: Stop-Hook Recursion Safety Cap (`HITL_STOP_MAX_TURNS`) & Global `HITL_HOOK_DISABLED` Kill-Switch | PENDING |
+| 2026-12-18 | researcher | IDEA-743: `agents list` Envelope Normalization, Active-Agent Highlight, & Dynamic Column Layout | PENDING |
+| 2026-12-18 | researcher | IDEA-744: Configurable Multi-Turn Context & Tool-Action Digest in `review_and_continue` Hook | PENDING |
+| 2026-12-18 | researcher | IDEA-745: Event-Type Filtering (`HITL_CODEX_EVENTS`) & Structured Formatters in `hitl-codex-notify` | PENDING |
+| 2026-12-18 | researcher | IDEA-746: MCP `ToolAnnotations` Metadata & Typed `Field` Descriptions in `proxy_handler_v2.py` | PENDING |
+| 2026-12-18 | researcher | IDEA-747: Remove Dead `get_backend_tools()` Stub & Double-Patched Mocks in Proxy Test Suite | PENDING |
 
 ---
 
