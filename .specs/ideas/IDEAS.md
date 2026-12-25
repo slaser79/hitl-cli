@@ -683,6 +683,21 @@
 | 2026-11-20 | researcher | IDEA-685: Headless SSH / Container Login Detection & `--no-browser` Port-Forwarding Guide | PENDING |
 | 2026-11-20 | researcher | IDEA-686: MCP Progress Notification Heartbeats (`notifications/progress`) During Long Human Waits | PENDING |
 | 2026-11-20 | researcher | IDEA-687: Claude Code `Notification` & `PermissionRequest` Real-Time Hook Adapters | PENDING |
+| 2026-12-25 | researcher | IDEA-748: Runtime `get_backend_base_url()` Resolution Eliminating Import-Time `HITL_SERVER_URL` Freezing | PENDING |
+| 2026-12-25 | researcher | IDEA-749: Fail-Fast 30s Timeout for Fire-and-Forget `notify_human` and `notify_human_e2ee` Calls | PENDING |
+| 2026-12-25 | researcher | IDEA-750: Null-Safe and Structured-Input Parsing in `hitl-codex-notify` | PENDING |
+| 2026-12-25 | researcher | IDEA-751: RFC 7591 Public-Client Auth Method and OAuth Callback `error_description` Fallback Fix | PENDING |
+| 2026-12-25 | researcher | IDEA-752: Strict `dict` Type-Guard Validation for Persisted Credential/Key Files and Hook `stdin` | PENDING |
+| 2026-12-25 | researcher | IDEA-753: Whitespace/Newline Sanitization and Control-Character Guard for `HITL_API_KEY` | PENDING |
+| 2026-12-25 | researcher | IDEA-754: Tilde Expansion, Regular-File Guard, and Stderr-Only Read Errors in `review_and_continue` Hook | PENDING |
+| 2026-12-25 | researcher | IDEA-755: Eliminate `E2BIG` (`MAX_ARG_STRLEN`) Crashes and `cmdline` Exposure in Agent Hook Subprocess Calls | PENDING |
+| 2026-12-25 | researcher | IDEA-756: Harden `HITL_HOOK_DEBUG_FILE` Against Symlink Clobbering and Unbounded Log Growth | PENDING |
+| 2026-12-25 | researcher | IDEA-757: Cross-Platform CI Test Matrix (Linux, macOS, Windows) in `python-app.yml` | PENDING |
+| 2026-12-25 | researcher | IDEA-758: Automated Dependency Vulnerability Scanning (`pip-audit`) and `uv.lock` Freshness Gate in CI | PENDING |
+| 2026-12-25 | researcher | IDEA-759: Non-UTF8 Terminal Output Resilience and Explicit `encoding="utf-8"` for Credential File I/O | PENDING |
+| 2026-12-25 | researcher | IDEA-760: Nix Flake `pytest-timeout` / `ruff` Parity and Runtime Dependency Verification | PENDING |
+| 2026-12-25 | researcher | IDEA-761: Non-Blocking `--no-wait` Mode for `hitl-cli notify-completion` | PENDING |
+| 2026-12-25 | researcher | IDEA-762: Graceful `SIGTERM`/`SIGINT` Shutdown and Stdio Drain for `hitl-cli proxy` | PENDING |
 
 ---
 
