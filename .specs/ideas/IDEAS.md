@@ -683,6 +683,21 @@
 | 2026-11-20 | researcher | IDEA-685: Headless SSH / Container Login Detection & `--no-browser` Port-Forwarding Guide | PENDING |
 | 2026-11-20 | researcher | IDEA-686: MCP Progress Notification Heartbeats (`notifications/progress`) During Long Human Waits | PENDING |
 | 2026-11-20 | researcher | IDEA-687: Claude Code `Notification` & `PermissionRequest` Real-Time Hook Adapters | PENDING |
+| 2027-01-01 | researcher | IDEA-763: Purge Tracked Agent Settings Secrets (`.gemini/settings.json`, `.qwen/settings.json`) and Remove Stray `.` Rule from `.gitignore` | PENDING |
+| 2027-01-01 | researcher | IDEA-764: Route All CLI Error Output to `stderr` (`err=True`) Across `main.py` and `api_client.py` | PENDING |
+| 2027-01-01 | researcher | IDEA-765: Verify Public/Private Keypair Correspondence in `crypto.py` and Enforce Strict Base64 & `dict` Checks on Decryption | PENDING |
+| 2027-01-01 | researcher | IDEA-766: Add Explicit `hatchling` Sdist & Wheel Allowlist in `pyproject.toml` | PENDING |
+| 2027-01-01 | researcher | IDEA-767: Enforce `HITL_API_KEY` REST Routing Inside `MCPClient.call_tool()` and Prune Unused `*_api_key` Helpers | PENDING |
+| 2027-01-01 | researcher | IDEA-768: Zero-Copy `stdin` (`-`) and `@file` Payload Input for `request`, `notify`, and `notify-completion` | PENDING |
+| 2027-01-01 | researcher | IDEA-769: Validate OAuth Token Responses (`access_token`, `token_type`, Numeric `expires_in > 0`) in `auth.py` | PENDING |
+| 2027-01-01 | researcher | IDEA-770: Validate `--name` Against HTTP Header Injection & Non-ASCII Crashes on `X-MCP-Agent-Name` | PENDING |
+| 2027-01-01 | researcher | IDEA-771: Multi-Device E2EE Candidate-Key Decryption and Deduplicated Key-Fetch Helper | PENDING |
+| 2027-01-01 | researcher | IDEA-772: ANSI & OSC Escape-Sequence Sanitization for Untrusted Responses, Agent Names, and GitHub Titles | PENDING |
+| 2027-01-01 | researcher | IDEA-773: Add `params` Support, `User-Agent` Header, `timeout is None` Check, and `httpx` Error Wrapping in `ApiClient` | PENDING |
+| 2027-01-01 | researcher | IDEA-774: Warn on Ignored `--agent-id`/`--agent-name` Flags and Validate `client_type` & Response Schema in `admin register-client` | PENDING |
+| 2027-01-01 | researcher | IDEA-775: Consolidate Legacy `[tool.uv] dev-dependencies` into PEP 735 `[dependency-groups]` and Add `flake.nix` CI Build Check | PENDING |
+| 2027-01-01 | researcher | IDEA-776: Stat-Based Transcript Stabilization Guard in `review_and_continue` Hook | PENDING |
+| 2027-01-01 | researcher | IDEA-777: Accept HTTP `201 Created` in `register_public_key_with_backend()` and Validate `repo`/`days` Inputs in `daily-report` | PENDING |
 
 ---
 
